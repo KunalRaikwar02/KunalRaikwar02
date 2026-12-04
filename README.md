@@ -6,6 +6,8 @@
 ## 📌 About Me
 - 💡 <em>I'm Kunal Raikwar, an aspiring Full Stack Web Developer from India. BCA graduate and currently pursuing MCA. Passionate about building web applications, learning new technologies, and improving my skills through hands-on projects.</em>
 
+## 📊 GitHub Stats & Trophies
+
 <p align="center">
   <img src="https://www.gitskins.com/api/section/stats?username=kunalraikwar02&theme=github-dark&mode=dark" alt="GitHub Stats" width="49%" />
   <img src="https://streak-stats.demolab.com/?user=kunalraikwar02&theme=nightowl&hide_border=true&cache_seconds=86400" alt="GitHub Streak" width="49%" />
